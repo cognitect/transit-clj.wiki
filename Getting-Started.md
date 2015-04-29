@@ -2,6 +2,6 @@
 
 ## Writing
 
-## Write Custom Vaues
+## Write Custom Values
 
 ## Reading Custom Types
